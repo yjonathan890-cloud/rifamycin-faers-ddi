@@ -1,0 +1,71 @@
+analysis,drug,rif_cases,rif_reports,comp_cases,comp_reports,crude_ROR
+CLIN-1 anticoagulants: thromboembolism,warfarin,40,348,676,8617,1.53 (1.09-2.14)
+CLIN-1 anticoagulants: thromboembolism,apixaban,25,217,974,11597,1.42 (0.93-2.17)
+CLIN-1 anticoagulants: thromboembolism,rivaroxaban,17,146,653,6958,1.27 (0.76-2.12)
+CLIN-1 anticoagulants: thromboembolism,edoxaban,6,34,95,970,1.97 (0.80-4.89)
+CLIN-1 anticoagulants: thromboembolism,dabigatran,6,19,82,1416,7.51 (2.78-20.26)
+CLIN-1a DOACs: thromboembolism,apixaban,25,216,974,11595,1.43 (0.94-2.18)
+CLIN-1a DOACs: thromboembolism,rivaroxaban,17,145,653,6958,1.28 (0.77-2.14)
+CLIN-1a DOACs: thromboembolism,edoxaban,6,34,95,970,1.97 (0.80-4.89)
+CLIN-1a DOACs: thromboembolism,dabigatran,6,19,82,1415,7.50 (2.78-20.25)
+CLIN-1b warfarin: thromboembolism,warfarin,40,348,676,8610,1.52 (1.09-2.14)
+CTRL anticoagulants: bleeding (neg. control outcome),warfarin,42,348,1244,8648,0.82 (0.59-1.13)
+CTRL anticoagulants: bleeding (neg. control outcome),apixaban,19,216,1214,11591,0.82 (0.51-1.33)
+CTRL anticoagulants: bleeding (neg. control outcome),rivaroxaban,12,145,1329,6921,0.38 (0.21-0.69)
+CTRL anticoagulants: bleeding (neg. control outcome),edoxaban,6,35,160,970,1.05 (0.43-2.56)
+CTRL anticoagulants: bleeding (neg. control outcome),dabigatran,2,19,569,1419,
+CLIN-2 contraceptive implant: pregnancy,etonogestrel,48,51,25,276,160.64 (46.64-553.31)
+CLIN-2 contraceptive implant: pregnancy,levonorgestrel,2,2,0,0,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,ethinylestradiol,0,35,30,3923,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,drospirenone,0,24,8,725,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,desogestrel,0,13,1,1186,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,norethisterone,0,11,6,1620,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,levonorgestrel,0,9,13,867,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,norgestimate,0,3,9,512,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,etonogestrel,0,2,4,229,
+CLIN-2a oral/ring/patch contraceptives: pregnancy,norelgestromin,0,1,1,52,
+CTRL levonorgestrel IUD: pregnancy (neg. control victim),levonorgestrel,0,4,40,706,
+CLIN-3 methadone/buprenorphine: withdrawal,buprenorphine,3,46,82,2023,1.65 (0.50-5.43)
+CLIN-3 methadone/buprenorphine: withdrawal,methadone,9,40,50,1848,10.44 (4.72-23.09)
+CLIN-3a methadone: withdrawal,methadone,9,40,50,1846,10.43 (4.72-23.06)
+CLIN-4 antiretrovirals: HIV virologic failure,efavirenz,11,308,9,1166,4.76 (1.96-11.60)
+CLIN-4 antiretrovirals: HIV virologic failure,dolutegravir,49,276,7,1820,55.91 (25.02-124.91)
+CLIN-4 antiretrovirals: HIV virologic failure,raltegravir,10,121,2,646,29.01 (6.27-134.17)
+CLIN-4 antiretrovirals: HIV virologic failure,darunavir,4,89,4,960,11.25 (2.76-45.77)
+CLIN-4 antiretrovirals: HIV virologic failure,lopinavir,4,77,10,1834,9.99 (3.06-32.62)
+CLIN-4 antiretrovirals: HIV virologic failure,nevirapine,1,53,3,385,
+CLIN-4 antiretrovirals: HIV virologic failure,bictegravir,0,41,3,738,
+CLIN-4 antiretrovirals: HIV virologic failure,atazanavir,6,24,2,458,76.00 (14.33-403.00)
+CLIN-4 antiretrovirals: HIV virologic failure,elvitegravir,0,17,3,571,
+CLIN-4 antiretrovirals: HIV virologic failure,rilpivirine,0,16,6,601,
+CLIN-4 antiretrovirals: HIV virologic failure,cabotegravir,0,3,5,121,
+CLIN-4 antiretrovirals: HIV virologic failure,doravirine,0,1,1,59,
+CLIN-4 antiretrovirals: HIV virologic failure,lenacapavir,0,0,0,28,
+CLIN-4s antiretrovirals: broad definition,efavirenz,11,308,14,1166,3.05 (1.37-6.78)
+CLIN-4s antiretrovirals: broad definition,dolutegravir,49,276,10,1820,39.07 (19.52-78.21)
+CLIN-4s antiretrovirals: broad definition,raltegravir,10,121,5,646,11.55 (3.87-34.43)
+CLIN-4s antiretrovirals: broad definition,darunavir,4,89,10,960,4.47 (1.37-14.56)
+CLIN-4s antiretrovirals: broad definition,lopinavir,4,77,23,1831,4.31 (1.45-12.78)
+CLIN-4s antiretrovirals: broad definition,nevirapine,1,53,6,385,
+CLIN-4s antiretrovirals: broad definition,bictegravir,0,41,4,738,
+CLIN-4s antiretrovirals: broad definition,atazanavir,6,24,10,457,14.90 (4.88-45.50)
+CLIN-4s antiretrovirals: broad definition,elvitegravir,0,17,12,570,
+CLIN-4s antiretrovirals: broad definition,rilpivirine,0,16,14,601,
+CLIN-4s antiretrovirals: broad definition,cabotegravir,0,3,5,121,
+CLIN-4s antiretrovirals: broad definition,doravirine,0,1,1,59,
+CLIN-4s antiretrovirals: broad definition,lenacapavir,0,0,0,28,
+CLIN-5 immunosuppressants: SOT rejection,tacrolimus,41,416,355,9114,2.70 (1.92-3.79)
+CLIN-5 immunosuppressants: SOT rejection,ciclosporin,6,301,90,4992,1.11 (0.48-2.55)
+CLIN-5 immunosuppressants: SOT rejection,sirolimus,20,41,15,1104,69.14 (31.17-153.37)
+PK-1 anticoagulants: drug level low,warfarin,40,346,45,8621,24.91 (16.03-38.72)
+PK-1 anticoagulants: drug level low,apixaban,1,217,1,11593,
+PK-1 anticoagulants: drug level low,rivaroxaban,2,145,0,6973,
+PK-1 anticoagulants: drug level low,edoxaban,0,34,0,970,
+PK-1 anticoagulants: drug level low,dabigatran,1,19,0,1421,
+PK-2 azoles: drug level low,voriconazole,26,234,85,6466,9.38 (5.92-14.87)
+PK-2 azoles: drug level low,itraconazole,8,100,4,1601,34.72 (10.26-117.42)
+PK-2 azoles: drug level low,posaconazole,3,54,20,4377,12.81 (3.69-44.48)
+PK-2 azoles: drug level low,isavuconazole,7,35,24,1510,15.48 (6.16-38.89)
+PK-3 immunosuppressants: drug level low,tacrolimus,32,415,30,9086,25.22 (15.17-41.94)
+PK-3 immunosuppressants: drug level low,ciclosporin,8,302,4,4985,33.88 (10.14-113.18)
+PK-3 immunosuppressants: drug level low,sirolimus,3,41,1,1103,87.00 (8.84-855.86)

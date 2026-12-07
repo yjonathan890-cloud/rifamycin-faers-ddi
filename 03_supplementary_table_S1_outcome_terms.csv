@@ -1,0 +1,549 @@
+outcome,preferred_term,reports
+anticoag_level_low,international normalised ratio decreased,1538
+anticoag_level_low,anticoagulation drug level below therapeutic,554
+anticoag_level_low,anticoagulation drug level decreased,120
+bleeding,haemorrhage,76448
+bleeding,injection site haemorrhage,61644
+bleeding,gastrointestinal haemorrhage,58444
+bleeding,epistaxis,56167
+bleeding,vaginal haemorrhage,30528
+bleeding,rectal haemorrhage,29762
+bleeding,cerebral haemorrhage,25196
+bleeding,haematuria,23872
+bleeding,haemoptysis,19663
+bleeding,haematoma,17612
+bleeding,melaena,14992
+bleeding,upper gastrointestinal haemorrhage,13099
+bleeding,skin haemorrhage,12813
+bleeding,internal haemorrhage,11307
+bleeding,haemorrhage intracranial,10355
+bleeding,subdural haematoma,10247
+bleeding,gingival bleeding,10004
+bleeding,eye haemorrhage,9032
+bleeding,genital haemorrhage,8687
+bleeding,post procedural haemorrhage,7424
+bleeding,gastric haemorrhage,7398
+bleeding,subarachnoid haemorrhage,7284
+bleeding,diarrhoea haemorrhagic,6771
+bleeding,shock haemorrhagic,6318
+bleeding,lower gastrointestinal haemorrhage,5652
+bleeding,haemorrhagic stroke,5502
+bleeding,mouth haemorrhage,5224
+bleeding,pulmonary haemorrhage,4862
+bleeding,retinal haemorrhage,4386
+bleeding,ulcer haemorrhage,4363
+bleeding,pulmonary alveolar haemorrhage,4177
+bleeding,intestinal haemorrhage,3850
+bleeding,haemorrhoidal haemorrhage,3574
+bleeding,gastric ulcer haemorrhage,3453
+bleeding,procedural haemorrhage,3320
+bleeding,infusion site haemorrhage,3068
+bleeding,uterine haemorrhage,3027
+bleeding,wound haemorrhage,2853
+bleeding,muscle haemorrhage,2687
+bleeding,conjunctival haemorrhage,2565
+bleeding,haemorrhagic diathesis,2509
+bleeding,haemorrhage subcutaneous,2505
+bleeding,application site haemorrhage,2472
+bleeding,injection site haematoma,2446
+bleeding,cerebral haematoma,2352
+bleeding,haemorrhagic anaemia,2186
+bleeding,anal haemorrhage,2020
+bleeding,haemorrhage urinary tract,1947
+bleeding,subdural haemorrhage,1922
+bleeding,diverticulum intestinal haemorrhagic,1866
+bleeding,duodenal ulcer haemorrhage,1854
+bleeding,catheter site haemorrhage,1852
+bleeding,vitreous haemorrhage,1840
+bleeding,intraventricular haemorrhage,1732
+bleeding,traumatic haemorrhage,1713
+bleeding,large intestinal haemorrhage,1688
+bleeding,pericardial haemorrhage,1571
+bleeding,oesophageal varices haemorrhage,1544
+bleeding,intra-abdominal haemorrhage,1532
+bleeding,urinary bladder haemorrhage,1524
+bleeding,ear haemorrhage,1520
+bleeding,renal haemorrhage,1477
+bleeding,abdominal wall haematoma,1477
+bleeding,stoma site haemorrhage,1477
+bleeding,retroperitoneal haematoma,1427
+bleeding,small intestinal haemorrhage,1425
+bleeding,retroperitoneal haemorrhage,1366
+bleeding,haemorrhagic transformation stroke,1252
+bleeding,haematoma muscle,1193
+bleeding,post procedural haematoma,1073
+bleeding,amyloid related imaging abnormality-microhaemorrhages and haemosiderin deposits,1066
+bleeding,cerebellar haemorrhage,1018
+bleeding,gastritis haemorrhagic,1008
+bleeding,spontaneous haemorrhage,976
+bleeding,coital bleeding,921
+bleeding,oesophageal haemorrhage,902
+bleeding,subcutaneous haematoma,891
+bleeding,arterial haemorrhage,891
+bleeding,enterocolitis haemorrhagic,889
+bleeding,pharyngeal haemorrhage,887
+bleeding,haemorrhagic arteriovenous malformation,887
+bleeding,lip haemorrhage,881
+bleeding,extradural haematoma,865
+bleeding,tongue haemorrhage,860
+bleeding,intra-abdominal haematoma,859
+bleeding,mucosal haemorrhage,825
+bleeding,traumatic haematoma,793
+bleeding,traumatic intracranial haemorrhage,790
+bleeding,haemorrhagic disorder,757
+bleeding,gastrointestinal ulcer haemorrhage,722
+bleeding,peritoneal haemorrhage,719
+bleeding,thalamus haemorrhage,684
+bleeding,basal ganglia haemorrhage,667
+bleeding,brain stem haemorrhage,616
+bleeding,gastrointestinal polyp haemorrhage,573
+bleeding,penile haemorrhage,569
+bleeding,spontaneous haematoma,567
+bleeding,hepatic haemorrhage,548
+bleeding,spinal epidural haematoma,546
+bleeding,peptic ulcer haemorrhage,494
+bleeding,puncture site haemorrhage,484
+bleeding,incision site haemorrhage,482
+bleeding,nail bed bleeding,460
+bleeding,respiratory tract haemorrhage,443
+bleeding,cerebral microhaemorrhage,430
+bleeding,bleeding varicose vein,414
+bleeding,adrenal haemorrhage,410
+bleeding,central nervous system haemorrhage,400
+bleeding,intracranial haematoma,398
+bleeding,urethral haemorrhage,395
+bleeding,haemorrhagic cerebral infarction,390
+bleeding,splenic haemorrhage,382
+bleeding,renal haematoma,376
+bleeding,haematoma infection,375
+bleeding,haemorrhagic infarction,373
+bleeding,gastrointestinal vascular malformation haemorrhagic,373
+bleeding,implant site haemorrhage,343
+bleeding,oesophageal ulcer haemorrhage,312
+bleeding,spinal cord haemorrhage,311
+bleeding,periorbital haematoma,310
+bleeding,hepatic haematoma,303
+bleeding,urogenital haemorrhage,297
+bleeding,pelvic haematoma,295
+bleeding,skin ulcer haemorrhage,279
+bleeding,medical device site haemorrhage,279
+bleeding,soft tissue haemorrhage,270
+bleeding,eye haematoma,259
+bleeding,haemorrhagic erosive gastritis,258
+bleeding,infusion site haematoma,255
+bleeding,breast haemorrhage,254
+bleeding,chest wall haematoma,254
+bleeding,gastric varices haemorrhage,252
+bleeding,venous haemorrhage,240
+bleeding,pancreatitis haemorrhagic,233
+bleeding,prostatic haemorrhage,230
+bleeding,tracheal haemorrhage,230
+bleeding,putamen haemorrhage,224
+bleeding,penile haematoma,222
+bleeding,large intestinal ulcer haemorrhage,217
+bleeding,chronic gastrointestinal bleeding,215
+bleeding,diverticulitis intestinal haemorrhagic,213
+bleeding,splenic haematoma,211
+bleeding,subcapsular renal haematoma,210
+bleeding,spinal cord haematoma,208
+bleeding,bronchial haemorrhage,203
+bleeding,tooth socket haemorrhage,202
+bleeding,abdominal wall haemorrhage,198
+bleeding,cerebellar haematoma,186
+bleeding,anal fissure haemorrhage,184
+bleeding,oesophagitis haemorrhagic,179
+bleeding,ovarian haemorrhage,179
+bleeding,periorbital haemorrhage,173
+bleeding,optic disc haemorrhage,172
+bleeding,rectal ulcer haemorrhage,171
+bleeding,catheter site haematoma,171
+bleeding,haemorrhagic ascites,169
+bleeding,vessel puncture site haemorrhage,169
+bleeding,pituitary haemorrhage,160
+bleeding,vascular access site haemorrhage,159
+bleeding,pelvic haemorrhage,158
+bleeding,implant site haematoma,153
+bleeding,mucocutaneous haemorrhage,149
+bleeding,breast haematoma,148
+bleeding,subgaleal haematoma,144
+bleeding,arteriovenous fistula site haemorrhage,143
+bleeding,thoracic haemorrhage,143
+bleeding,post procedural haematuria,142
+bleeding,incision site haematoma,136
+bleeding,cervix haemorrhage uterine,136
+bleeding,choroidal haemorrhage,134
+bleeding,gastrointestinal angiodysplasia haemorrhagic,134
+bleeding,subarachnoid haematoma,132
+bleeding,tongue haematoma,130
+bleeding,anastomotic haemorrhage,128
+bleeding,scleral haemorrhage,128
+bleeding,intestinal haematoma,125
+bleeding,epidural haemorrhage,123
+bleeding,tonsillar haemorrhage,123
+bleeding,eyelid bleeding,123
+bleeding,umbilical haemorrhage,122
+bleeding,mediastinal haematoma,117
+bleeding,anastomotic ulcer haemorrhage,116
+bleeding,peritoneal haematoma,115
+bleeding,spinal subdural haematoma,115
+bleeding,aortic intramural haematoma,115
+bleeding,paranasal sinus haemorrhage,111
+bleeding,perirenal haematoma,109
+bleeding,gastroduodenal haemorrhage,108
+bleeding,small intestinal ulcer haemorrhage,106
+bleeding,wound haematoma,105
+bleeding,administration site haemorrhage,104
+bleeding,oesophageal intramural haematoma,103
+bleeding,vessel puncture site haematoma,98
+bleeding,pharyngeal haematoma,96
+bleeding,duodenitis haemorrhagic,96
+bleeding,pulmonary haematoma,96
+bleeding,stomatitis haemorrhagic,90
+bleeding,ocular retrobulbar haemorrhage,89
+bleeding,uterine haematoma,86
+bleeding,splinter haemorrhages,85
+bleeding,acute haemorrhagic ulcerative colitis,84
+bleeding,mesenteric haematoma,82
+bleeding,arterial intramural haematoma,80
+bleeding,pancreatic haemorrhage,78
+bleeding,laryngeal haemorrhage,75
+bleeding,haemorrhagic necrotic pancreatitis,75
+bleeding,application site haematoma,73
+bleeding,mesenteric haemorrhage,72
+bleeding,oral mucosa haematoma,70
+bleeding,cephalhaematoma,70
+bleeding,corneal bleeding,70
+bleeding,testicular haemorrhage,68
+bleeding,joint microhaemorrhage,68
+bleeding,myocardial haemorrhage,66
+bleeding,eyelid haematoma,65
+bleeding,traumatic subarachnoid haemorrhage,64
+bleeding,scrotal haematoma,63
+bleeding,vulval haemorrhage,63
+bleeding,puncture site haematoma,62
+bleeding,haemorrhagic pneumonia,61
+bleeding,ureteric haemorrhage,60
+bleeding,spinal subarachnoid haemorrhage,59
+bleeding,posthaemorrhagic hydrocephalus,58
+bleeding,radiation associated haemorrhage,57
+bleeding,proctitis haemorrhagic,57
+bleeding,haematuria traumatic,56
+bleeding,laryngeal haematoma,56
+bleeding,graft haemorrhage,54
+bleeding,vaginal haematoma,52
+bleeding,adrenal haematoma,52
+bleeding,mediastinal haemorrhage,50
+bleeding,lacrimal haemorrhage,50
+bleeding,subcapsular hepatic haematoma,50
+bleeding,thyroid haemorrhage,49
+bleeding,spinal epidural haemorrhage,49
+bleeding,colonic haematoma,47
+bleeding,retinopathy haemorrhagic,46
+bleeding,medical device site haematoma,46
+bleeding,haemorrhage coronary artery,45
+bleeding,subcapsular splenic haematoma,45
+bleeding,brain stem haematoma,43
+bleeding,intraocular haematoma,43
+bleeding,scalp haematoma,43
+bleeding,vascular access site haematoma,41
+bleeding,administration site haematoma,40
+bleeding,basal ganglia haematoma,40
+bleeding,instillation site haemorrhage,38
+bleeding,cerebellar microhaemorrhage,38
+bleeding,tooth pulp haemorrhage,38
+bleeding,optic nerve sheath haemorrhage,37
+bleeding,subretinal haematoma,37
+bleeding,vaccination site haemorrhage,34
+bleeding,orbital haematoma,34
+bleeding,iris haemorrhage,33
+bleeding,haemorrhage subepidermal,32
+bleeding,traumatic intracranial haematoma,32
+bleeding,scrotal haemorrhage,31
+bleeding,orbital haemorrhage,31
+bleeding,lymph node haemorrhage,30
+bleeding,naevus haemorrhage,29
+bleeding,intestinal varices haemorrhage,29
+bleeding,anorectal varices haemorrhage,28
+bleeding,peripheral artery haematoma,28
+bleeding,urinary bladder haematoma,27
+bleeding,vascular anastomotic haemorrhage,27
+bleeding,brain stem microhaemorrhage,25
+bleeding,lip haematoma,24
+bleeding,anal ulcer haemorrhage,24
+bleeding,cerebral arteriovenous malformation haemorrhagic,23
+bleeding,auricular haematoma,20
+bleeding,deep dissecting haematoma,19
+bleeding,peripheral vascular haematoma,18
+bleeding,spontaneous subdural haematoma,18
+bleeding,gastroduodenitis haemorrhagic,17
+bleeding,extra-axial haemorrhage,17
+bleeding,paranasal sinus haematoma,16
+bleeding,haemorrhagic adrenal infarction,16
+bleeding,haemorrhagic cerebellar infarction,14
+bleeding,cervix haematoma uterine,13
+bleeding,nasal septum haematoma,12
+bleeding,ovarian haematoma,12
+bleeding,subgaleal haemorrhage,12
+bleeding,gastrointestinal anastomotic haemorrhage,12
+bleeding,gastrooesophageal haemorrhage,12
+bleeding,spinal subdural haemorrhage,11
+bleeding,parotid gland haemorrhage,11
+bleeding,jugular vein haemorrhage,11
+bleeding,arteriovenous fistula site haematoma,10
+bleeding,arteriovenous graft site haemorrhage,9
+bleeding,parathyroid haemorrhage,9
+bleeding,choroidal haematoma,9
+bleeding,nephritis haemorrhagic,9
+bleeding,"gastric ulcer haemorrhage, obstructive",9
+bleeding,umbilical cord haemorrhage,8
+bleeding,bone marrow haemorrhage,8
+bleeding,perineal haematoma,8
+bleeding,post-traumatic punctate intraepidermal haemorrhage,8
+bleeding,subendocardial haemorrhage,8
+bleeding,stress ulcer haemorrhage,8
+bleeding,gallbladder haematoma,8
+bleeding,umbilical haematoma,7
+bleeding,vulval haematoma,7
+bleeding,hepatic artery haemorrhage,7
+bleeding,vocal cord haemorrhage,7
+bleeding,vaccination site haematoma,6
+bleeding,pelvic haematoma obstetric,6
+bleeding,bursal haematoma,6
+bleeding,periosteal haematoma,6
+bleeding,thalamic microhaemorrhage,6
+bleeding,arteriovenous graft site haematoma,5
+bleeding,vitreous haematoma,5
+bleeding,haemorrhagic gastroenteritis,5
+bleeding,subfascial haematoma,5
+bleeding,papillary muscle haemorrhage,4
+bleeding,broad ligament haematoma,4
+bleeding,ciliary body haemorrhage,3
+bleeding,splenic varices haemorrhage,2
+bleeding,scleral haematoma,2
+bleeding,omental haemorrhage,2
+bleeding,splenic artery haemorrhage,2
+bleeding,gastritis alcoholic haemorrhagic,1
+bleeding,bronchial varices haemorrhage,1
+bleeding,haemorrhagic cellulitis,1
+bleeding,intramyocardial dissecting haematoma,1
+bleeding,cephalhaematoma excision,1
+bleeding,neovaginal haemorrhage,1
+bleeding,hepatic vein haemorrhage,1
+bleeding,haemorrhagic intestinal infarction,1
+drug_level_low,drug level decreased,8230
+drug_level_low,drug level below therapeutic,4594
+hiv_virologic,virologic failure,5046
+hiv_virologic,hiv viraemia,204
+hiv_virologic_broad,virologic failure,5046
+hiv_virologic_broad,viral load increased,2990
+hiv_virologic_broad,hiv viraemia,204
+immuno_level_low,immunosuppressant drug level decreased,872
+opioid_withdrawal,drug withdrawal syndrome,63498
+opioid_withdrawal,withdrawal syndrome,33437
+opioid_withdrawal,inadequate analgesia,3285
+opioid_withdrawal,drug withdrawal convulsions,1432
+sot_rejection,transplant rejection,5880
+sot_rejection,kidney transplant rejection,2724
+sot_rejection,liver transplant rejection,1040
+sot_rejection,heart transplant rejection,712
+sot_rejection,graft loss,489
+sot_rejection,lung transplant rejection,456
+sot_rejection,pancreas transplant rejection,131
+sot_rejection,intestine transplant rejection,65
+sot_rejection,solid organ transplant rejection,28
+sot_rejection,renal and pancreas transplant rejection,21
+sot_rejection,multiple organ transplant rejection,7
+sot_rejection,heart-lung transplant rejection,4
+thromboembolic,cerebrovascular accident,101133
+thromboembolic,myocardial infarction,86170
+thromboembolic,thrombosis,55883
+thromboembolic,pulmonary embolism,54031
+thromboembolic,deep vein thrombosis,34632
+thromboembolic,transient ischaemic attack,19161
+thromboembolic,acute myocardial infarction,18068
+thromboembolic,cerebral infarction,16224
+thromboembolic,ischaemic stroke,13024
+thromboembolic,pulmonary thrombosis,8555
+thromboembolic,embolism,5272
+thromboembolic,infarction,4305
+thromboembolic,venous thrombosis,2491
+thromboembolic,embolic stroke,2473
+thromboembolic,embolism venous,2367
+thromboembolic,portal vein thrombosis,2147
+thromboembolic,vascular stent thrombosis,2025
+thromboembolic,cerebral thrombosis,1778
+thromboembolic,deep vein thrombosis postoperative,1596
+thromboembolic,intracardiac thrombus,1594
+thromboembolic,atrial thrombosis,1492
+thromboembolic,thrombosis in device,1292
+thromboembolic,venous thrombosis limb,1291
+thromboembolic,cardiac ventricular thrombosis,1222
+thromboembolic,cerebral venous thrombosis,1215
+thromboembolic,splenic infarction,1197
+thromboembolic,lacunar infarction,1178
+thromboembolic,peripheral artery thrombosis,1163
+thromboembolic,arterial thrombosis,1141
+thromboembolic,jugular vein thrombosis,1095
+thromboembolic,cerebellar infarction,1027
+thromboembolic,pulmonary infarction,981
+thromboembolic,renal infarct,977
+thromboembolic,device related thrombosis,966
+thromboembolic,vena cava thrombosis,928
+thromboembolic,coronary artery thrombosis,867
+thromboembolic,cerebral venous sinus thrombosis,843
+thromboembolic,embolism arterial,836
+thromboembolic,superficial vein thrombosis,831
+thromboembolic,aortic thrombosis,764
+thromboembolic,ischaemic cerebral infarction,744
+thromboembolic,cerebral artery embolism,711
+thromboembolic,pelvic venous thrombosis,702
+thromboembolic,subclavian vein thrombosis,639
+thromboembolic,mesenteric vein thrombosis,625
+thromboembolic,carotid artery thrombosis,577
+thromboembolic,peripheral embolism,574
+thromboembolic,brain stem infarction,533
+thromboembolic,pulmonary artery thrombosis,503
+thromboembolic,embolic cerebral infarction,488
+thromboembolic,renal vein thrombosis,459
+thromboembolic,postoperative thrombosis,459
+thromboembolic,thrombotic stroke,431
+thromboembolic,intestinal infarction,403
+thromboembolic,thalamic infarction,390
+thromboembolic,superior sagittal sinus thrombosis,359
+thromboembolic,thrombotic cerebral infarction,315
+thromboembolic,cerebral artery thrombosis,309
+thromboembolic,intracranial venous sinus thrombosis,304
+thromboembolic,splenic vein thrombosis,301
+thromboembolic,retinal vein thrombosis,292
+thromboembolic,retinal vascular thrombosis,288
+thromboembolic,haemorrhoids thrombosed,273
+thromboembolic,catheter site thrombosis,273
+thromboembolic,spinal cord infarction,271
+thromboembolic,mesenteric artery thrombosis,264
+thromboembolic,silent myocardial infarction,251
+thromboembolic,basal ganglia infarction,244
+thromboembolic,peripheral vein thrombosis,239
+thromboembolic,ophthalmic vein thrombosis,232
+thromboembolic,hepatic infarction,225
+thromboembolic,arteriovenous fistula thrombosis,221
+thromboembolic,transverse sinus thrombosis,212
+thromboembolic,hepatic vein thrombosis,212
+thromboembolic,injection site thrombosis,210
+thromboembolic,infusion site thrombosis,207
+thromboembolic,renal artery thrombosis,203
+thromboembolic,axillary vein thrombosis,193
+thromboembolic,stroke in evolution,191
+thromboembolic,hepatic vascular thrombosis,186
+thromboembolic,hepatic artery thrombosis,181
+thromboembolic,cavernous sinus thrombosis,181
+thromboembolic,coronary artery embolism,166
+thromboembolic,splenic thrombosis,161
+thromboembolic,post procedural pulmonary embolism,159
+thromboembolic,thrombosis mesenteric vessel,157
+thromboembolic,renal vascular thrombosis,148
+thromboembolic,atheroembolism,135
+thromboembolic,placental infarction,128
+thromboembolic,basilar artery thrombosis,125
+thromboembolic,pulmonary venous thrombosis,122
+thromboembolic,brachiocephalic vein thrombosis,121
+thromboembolic,retinal artery thrombosis,115
+thromboembolic,retinal artery embolism,114
+thromboembolic,retinal infarction,114
+thromboembolic,renal embolism,113
+thromboembolic,prosthetic cardiac valve thrombosis,108
+thromboembolic,ovarian vein thrombosis,106
+thromboembolic,graft thrombosis,104
+thromboembolic,medical device site thrombosis,103
+thromboembolic,eye infarction,100
+thromboembolic,microembolism,96
+thromboembolic,splenic embolism,88
+thromboembolic,choroidal infarction,83
+thromboembolic,ophthalmic vascular thrombosis,83
+thromboembolic,paradoxical embolism,78
+thromboembolic,vascular graft thrombosis,76
+thromboembolic,splenic artery thrombosis,72
+thromboembolic,pulmonary microemboli,68
+thromboembolic,subclavian artery thrombosis,66
+thromboembolic,mesenteric artery embolism,66
+thromboembolic,sigmoid sinus thrombosis,66
+thromboembolic,visceral venous thrombosis,59
+thromboembolic,portosplenomesenteric venous thrombosis,59
+thromboembolic,cerebral microinfarction,56
+thromboembolic,shunt thrombosis,55
+thromboembolic,optic nerve infarction,54
+thromboembolic,vena cava embolism,53
+thromboembolic,vascular access site thrombosis,50
+thromboembolic,aortic embolus,46
+thromboembolic,testicular infarction,46
+thromboembolic,post procedural myocardial infarction,42
+thromboembolic,omental infarction,40
+thromboembolic,peripheral vein thrombus extension,39
+thromboembolic,penile vein thrombosis,34
+thromboembolic,vertebral artery thrombosis,33
+thromboembolic,carotid arterial embolus,31
+thromboembolic,truncus coeliacus thrombosis,31
+thromboembolic,brain stem thrombosis,31
+thromboembolic,thrombosed varicose vein,28
+thromboembolic,adrenal infarction,28
+thromboembolic,vascular pseudoaneurysm thrombosis,27
+thromboembolic,coronary bypass thrombosis,26
+thromboembolic,portal vein embolism,26
+thromboembolic,femoral artery embolism,25
+thromboembolic,periprocedural myocardial infarction,25
+thromboembolic,spinal artery thrombosis,23
+thromboembolic,intrapericardial thrombosis,22
+thromboembolic,implant site thrombosis,22
+thromboembolic,pituitary infarction,22
+thromboembolic,cerebellar embolism,22
+thromboembolic,cerebral microembolism,22
+thromboembolic,adrenal thrombosis,21
+thromboembolic,embolic cerebellar infarction,21
+thromboembolic,ophthalmic artery thrombosis,19
+thromboembolic,iliac artery embolism,17
+thromboembolic,arteriovenous graft thrombosis,16
+thromboembolic,thrombosis corpora cavernosa,16
+thromboembolic,postpartum venous thrombosis,15
+thromboembolic,hepatic artery embolism,15
+thromboembolic,embolic pneumonia,15
+thromboembolic,renal vein embolism,14
+thromboembolic,umbilical cord thrombosis,14
+thromboembolic,gastric infarction,14
+thromboembolic,aneurysm thrombosis,13
+thromboembolic,subclavian artery embolism,12
+thromboembolic,administration site thrombosis,11
+thromboembolic,application site thrombosis,11
+thromboembolic,stoma site thrombosis,11
+thromboembolic,internal capsule infarction,10
+thromboembolic,spermatic vein thrombosis,10
+thromboembolic,vessel puncture site thrombosis,9
+thromboembolic,inner ear infarction,9
+thromboembolic,cerebellar artery thrombosis,9
+thromboembolic,obstetrical pulmonary embolism,9
+thromboembolic,pancreatic infarction,8
+thromboembolic,tricuspid valve thrombosis,8
+thromboembolic,hepatic vein embolism,7
+thromboembolic,metastatic pulmonary embolism,6
+thromboembolic,postpartum thrombosis,6
+thromboembolic,brain stem embolism,6
+thromboembolic,jugular vein embolism,6
+thromboembolic,vertebrobasilar infarction,5
+thromboembolic,venous thrombosis in pregnancy,4
+thromboembolic,papillary muscle infarction,4
+thromboembolic,precerebral artery thrombosis,4
+thromboembolic,arterial bypass thrombosis,3
+thromboembolic,vaccination site thrombosis,3
+thromboembolic,subclavian vein embolism,3
+thromboembolic,thyroid infarction,2
+thromboembolic,spinal artery embolism,2
+thromboembolic,instillation site thrombosis,2
+thromboembolic,aortic aneurysm thrombosis,2
+thromboembolic,precerebral artery embolism,1
+thromboembolic,muscle infarction,1
+unintended_pregnancy,unintended pregnancy,6162
+unintended_pregnancy,pregnancy with contraceptive device,5231
+unintended_pregnancy,pregnancy with implant contraceptive,4280
+unintended_pregnancy,ectopic pregnancy with contraceptive device,1528
+unintended_pregnancy,pregnancy on contraceptive,1253
+unintended_pregnancy,pregnancy on oral contraceptive,1116
+unintended_pregnancy,pregnancy with contraceptive patch,70
+unintended_pregnancy,pregnancy with injectable contraceptive,46

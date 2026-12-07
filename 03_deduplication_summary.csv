@@ -1,0 +1,16 @@
+analysis,reports_before,removed_ruleA,removed_ruleB,removed_manual,reports_after,rif_cases_after
+CLIN-1 anticoagulants: thromboembolism,642489,51452,7760,0,583277,88
+CLIN-1a DOACs: thromboembolism,520429,44417,4619,0,471393,52
+CLIN-1b warfarin: thromboembolism,130363,8143,3290,0,118930,40
+CTRL anticoagulants: bleeding (neg. control outcome),642489,52687,7138,0,582664,78
+CLIN-2 contraceptive implant: pregnancy,55617,2818,297,4,52498,50
+CLIN-2a oral/ring/patch contraceptives: pregnancy,122248,4575,678,0,116995,0
+CTRL levonorgestrel IUD: pregnancy (neg. control victim),93703,8314,10,0,85379,0
+CLIN-3 methadone/buprenorphine: withdrawal,146388,5834,5284,0,135270,12
+CLIN-3a methadone: withdrawal,39281,2261,3687,0,33333,9
+CLIN-4 antiretrovirals: HIV virologic failure,132929,6519,7475,0,118935,65
+CLIN-4s antiretrovirals: broad definition,132929,6577,7465,0,118887,65
+CLIN-5 immunosuppressants: SOT rejection,212330,10534,26066,0,175730,66
+PK-1 anticoagulants: drug level low,642489,52032,8095,0,582362,43
+PK-2 azoles: drug level low,50482,3516,3495,0,43471,37
+PK-3 immunosuppressants: drug level low,212330,10587,26984,0,174759,43

@@ -1,0 +1,12 @@
+analysis,rif_cases,rif_reports,rfb_cases,rfb_reports,aROR_rifampicin_vs_rifabutin
+CLIN-1 anticoagulants: thromboembolism,88,720,5,69,1.31 (0.55-3.72)
+CLIN-1a DOACs: thromboembolism,52,407,4,49,0.95 (0.34-3.26)
+CLIN-1b warfarin: thromboembolism,40,348,1,23,1.16 (0.24-11.22)
+CTRL anticoagulants: bleeding (neg. control outcome),78,719,5,70,1.82 (0.75-5.30)
+CLIN-3 methadone/buprenorphine: withdrawal,12,85,0,13,4.80 (0.37-682.01)
+CLIN-4 antiretrovirals: HIV virologic failure,65,734,5,342,5.81 (2.43-16.80)
+CLIN-4s antiretrovirals: broad definition,65,734,5,342,5.81 (2.43-16.80)
+CLIN-5 immunosuppressants: SOT rejection,66,734,20,152,0.62 (0.35-1.14)
+PK-1 anticoagulants: drug level low,43,717,0,69,6.48 (0.86-830.40)
+PK-2 azoles: drug level low,37,379,2,68,2.32 (0.69-11.94)
+PK-3 immunosuppressants: drug level low,43,735,6,151,1.22 (0.55-3.19)

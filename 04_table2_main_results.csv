@@ -1,0 +1,15 @@
+Block,Analysis,Cases/reports,Comparator cases/reports,Crude ROR (95% CI),Adjusted ROR (95% CI),Omega (95% CrI),HCP reports only,Literature removed,Without extra de-duplication
+Pharmacokinetic signal,Oral anticoagulants: drug level below therapeutic,43/717,46/28350,39.26 (25.72-59.91),32.61 (21.12-50.24),4.03 (3.53 to 4.40),37.67 (22.84-62.74),37.82 (23.17-61.45),34.34 (23.07-51.22)
+Pharmacokinetic signal,Azole antifungals: drug level below therapeutic,37/379,106/12806,12.96 (8.78-19.13),11.90 (7.82-17.78),2.18 (1.63 to 2.57),12.93 (8.45-19.47),11.15 (5.19-22.01),14.02 (9.58-20.25)
+Pharmacokinetic signal,Immunosuppressants: drug level below therapeutic*,43/735,34/14097,25.70 (16.29-40.56),26.85 (16.83-43.23),3.62 (3.11 to 3.98),25.97 (15.71-43.67),29.17 (14.82-56.89),28.87 (18.95-44.39)
+Clinical loss of efficacy,Etonogestrel/levonorgestrel implant: pregnancy,50/53,25/276,167.33 (48.64-575.61),117.44 (39.43-475.38),3.49 (3.02 to 3.83),135.53 (34.04-842.37),119.88 (39.67-488.24),185.22 (59.34-823.59)
+Clinical loss of efficacy,"Oral, ring or patch contraceptives: pregnancy",0/64,39/5190,"",not estimable,–,"","",""
+Clinical loss of efficacy,Levonorgestrel IUD: pregnancy (control victim),0/4,40/706,"",not estimable,–,"","",""
+Clinical loss of efficacy,Antiretrovirals: HIV virologic failure,65/734,26/5985,22.27 (14.03-35.34),18.17 (11.20-30.26),1.77 (1.36 to 2.07),14.53 (8.68-25.08),24.49 (13.17-47.39),15.87 (10.20-25.22)
+Clinical loss of efficacy,Methadone: withdrawal,9/40,50/1846,10.43 (4.72-23.06),9.44 (3.95-21.10),1.24 (0.10 to 2.00),11.26 (4.02-29.26),10.77 (4.06-26.30),8.82 (3.69-19.69)
+Clinical loss of efficacy,Methadone or buprenorphine: withdrawal,12/85,118/3804,5.13 (2.71-9.71),5.54 (2.75-10.43),0.44 (-0.54 to 1.11),8.48 (3.81-17.55),5.62 (2.37-12.05),5.20 (2.60-9.67)
+Clinical loss of efficacy,Oral anticoagulants: thromboembolism,88/720,2339/28332,1.55 (1.23-1.94),1.48 (1.17-1.85),0.01 (-0.34 to 0.26),1.65 (1.29-2.10),1.27 (0.96-1.65),1.54 (1.25-1.88)
+Clinical loss of efficacy,– DOACs,52/407,1752/20458,1.56 (1.16-2.10),1.53 (1.13-2.04),-0.04 (-0.50 to 0.29),1.71 (1.23-2.33),1.38 (0.98-1.90),1.52 (1.16-1.98)
+Clinical loss of efficacy,– Warfarin,40/348,676/8610,1.52 (1.09-2.14),1.45 (1.02-2.02),0.43 (-0.09 to 0.81),1.58 (1.07-2.27),1.11 (0.70-1.69),1.59 (1.15-2.15)
+Clinical loss of efficacy,Oral anticoagulants: bleeding (control outcome),78/719,4217/28324,0.70 (0.55-0.88),0.71 (0.55-0.89),-1.05 (-1.42 to -0.78),0.68 (0.51-0.88),0.59 (0.44-0.79),0.68 (0.55-0.84)
+Clinical loss of efficacy,Immunosuppressants: solid-organ rejection*,66/734,397/14131,3.42 (2.60-4.49),3.35 (2.52-4.39),1.03 (0.62 to 1.32),3.41 (2.54-4.51),3.30 (2.11-4.98),3.49 (2.67-4.51)

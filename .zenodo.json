@@ -1,0 +1,69 @@
+{
+  "upload_type": "software",
+  "title": "Rifamycin-associated loss of efficacy of co-administered drugs: analysis code for an active-comparator drug-drug interaction study in FAERS, 2015-2026",
+  "creators": [
+    {
+      "name": "Yarnga, Jonathan",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0002-3297-5729"
+    },
+    {
+      "name": "Tungu, Janeth Sitta",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0000-4908-5533"
+    },
+    {
+      "name": "Yadav, Molaym",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0002-9445-7038"
+    },
+    {
+      "name": "Akor, Mary Enyo-jo",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0000-9868-2406"
+    },
+    {
+      "name": "Ansari, Afroj",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0000-4637-783X"
+    },
+    {
+      "name": "Trivedi, Yug",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0000-9444-0450"
+    },
+    {
+      "name": "Makwana, Rahul",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0006-0658-5769"
+    },
+    {
+      "name": "Panara, Jahnvi",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0008-5690-4857"
+    },
+    {
+      "name": "Parekh, Kushal",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0009-0009-4572-4006"
+    },
+    {
+      "name": "Vekaria, Hitesh",
+      "affiliation": "School of Pharmacy, RK University, Rajkot, Gujarat, India",
+      "orcid": "0000-0001-9309-9713"
+    }
+  ],
+  "description": "R code and aggregate result files for an active-comparator case-non-case analysis of rifamycin (rifampicin, rifabutin, rifapentine) drug-drug interactions causing loss of efficacy of co-administered drugs (anticoagulants, immunosuppressants, hormonal contraceptives, opioid agonist therapy, antiretrovirals and azole antifungals) in the FDA Adverse Event Reporting System (FAERS), 2015 Q1 to 2026 Q3. Raw FAERS data are public and are not redistributed.",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "pharmacovigilance",
+    "FAERS",
+    "drug-drug interactions",
+    "rifampicin",
+    "rifabutin",
+    "enzyme induction",
+    "tuberculosis",
+    "R"
+  ]
+}
